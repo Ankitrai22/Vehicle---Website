@@ -26,7 +26,9 @@ Project Objective This project was created to demonstrate front-end development 
 Download or clone the repository
 Open index.html in any modern web browser
 Enjoy the futuristic experience ✨
-Author Ankit Kumar Rai
+Author
+Ankit Kumar Rai
+
 B.Tech Student
 
 License This project is for educational purposes only.
